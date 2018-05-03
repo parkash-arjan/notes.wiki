@@ -20,3 +20,13 @@ Producer to send message to Topic
 
 Consumer to consume message
 .\bin\windows\kafka-console-consumer.bat --bootstrap-server localhost:9092 --topic first-kafka-topic  --from-beginning
+
+
+
+
+
+
+###Run Multi broker kafka On Windows
+.\bin\windows\kafka-server-start.bat .\config\server0.properties 
+.\bin\windows\kafka-server-start.bat .\config\server1.properties
+.\bin\windows\kafka-server-start.bat .\config\server2.properties

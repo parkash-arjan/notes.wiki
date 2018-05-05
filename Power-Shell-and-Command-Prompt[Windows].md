@@ -1,0 +1,2 @@
+### Change Title of Power Shell Console
+$host.UI.RawUI.WindowTitle = "Kafka-Broker-01"

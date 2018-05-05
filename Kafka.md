@@ -26,3 +26,9 @@ Commands to start Apache Kafka on windows
 .\bin\windows\kafka-server-start.bat .\config\server0.properties 
 .\bin\windows\kafka-server-start.bat .\config\server1.properties
 .\bin\windows\kafka-server-start.bat .\config\server2.properties
+
+
+
+
+### List Topics
+.\bin\windows\kafka-topics.bat --list --zookeeper localhost:2181

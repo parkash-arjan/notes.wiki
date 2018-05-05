@@ -9,3 +9,6 @@ https://github.com/deepika087/cs-video-courses/blob/master/README.md#distributed
 
 
 https://github.com/prakhar1989/awesome-courses#machine-learning
+
+
+https://gerardnico.com/dit/kafka/connect/rest

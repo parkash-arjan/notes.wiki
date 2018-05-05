@@ -12,3 +12,6 @@ https://github.com/prakhar1989/awesome-courses#machine-learning
 
 
 https://gerardnico.com/dit/kafka/connect/rest
+
+
+https://blogs.msdn.microsoft.com/commandline/2018/04/13/tabbed-console-starts-here/

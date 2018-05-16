@@ -23,3 +23,6 @@ https://conemu.github.io/
 
 ### Block Chain IBM
 https://www.redbooks.ibm.com/Redbooks.nsf/RedbookAbstracts/crse0401.html
+
+### Machine Learning Course
+https://www.appliedaicourse.com/course/applied-ai-course-online/

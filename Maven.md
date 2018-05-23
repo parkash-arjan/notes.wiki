@@ -1,4 +1,5 @@
 Oracle OJDBC jar Installation command
+
 mvn install:install-file -Dfile={c:\...\ojdbc6.jar}      -DgroupId=com.oracle -DartifactId=ojdbc6 -Dversion=11.2.0 -Dpackaging=jar
 
         <dependency>

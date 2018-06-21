@@ -31,3 +31,7 @@ https://www.appliedaicourse.com/course/applied-ai-course-online/
 
 ### Java ASCI Art for Spring Banner
 http://patorjk.com/software/taag/#p=display&f=Big&t=Fibonnci%0ALambok
+
+
+### Streamsets
+https://ask.streamsets.com/question/156/unable-to-start-streamsets-using-streamsets-dc/
